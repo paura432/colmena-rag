@@ -1,12 +1,15 @@
 [
-  {"id": 1, "pregunta": "¿Tengo que firmar un contrato por un año?", "documento": "membresias.md", "seccion": "Permanencia y forma de pago"},
-  {"id": 2, "pregunta": "Si cancelo una sala el mismo día, ¿me descuentan las horas?", "documento": "reservas-salas.md", "seccion": "Cancelar una reserva"},
-  {"id": 3, "pregunta": "Quiero dejar Colmena, ¿con cuánto tiempo tengo que avisar?", "documento": "bajas-y-reembolsos.md", "seccion": "Darse de baja"},
-  {"id": 4, "pregunta": "Me voy de viaje dos meses, ¿puedo dejar de pagar sin darme de baja?", "documento": "bajas-y-reembolsos.md", "seccion": "Pausar la membresía"},
-  {"id": 5, "pregunta": "Soy de la sede de Madrid, ¿puedo traer a mi perro?", "documento": "normas-de-uso.md", "seccion": "Animales de compañía"},
-  {"id": 6, "pregunta": "Tengo el plan Flex, ¿puedo entrar un domingo?", "documento": "normas-de-uso.md", "seccion": "Horarios de acceso"},
-  {"id": 7, "pregunta": "I'm a member in Lisbon, how much notice do I need to give to cancel?", "documento": "lisbon_house_rules.md", "seccion": "Membership cancellation"},
-  {"id": 8, "pregunta": "¿Puedo dejar comida en la nevera en agosto?", "documento": "aviso-verano.md", "seccion": null},
-  {"id": 9, "pregunta": "¿Tienen aparcamiento para bicicletas?", "documento": null, "seccion": null},
-  {"id": 10, "pregunta": "¿Cuál es la capital de Portugal?", "documento": null, "seccion": null}
+  {"id": 1, "pregunta": "¿Tengo que firmar un contrato por un año?", "documento": "membresias.md", "seccion": "Permanencia y forma de pago", "sede": null},
+  {"id": 2, "pregunta": "Si cancelo una sala el mismo día, ¿me descuentan las horas?", "documento": "reservas-salas.md", "seccion": "Cancelar una reserva", "sede": null},
+  {"id": 3, "pregunta": "Quiero dejar Colmena, ¿con cuánto tiempo tengo que avisar?", "documento": "bajas-y-reembolsos.md", "seccion": "Darse de baja", "sede": null},
+  {"id": 4, "pregunta": "Me voy de viaje dos meses, ¿puedo dejar de pagar sin darme de baja?", "documento": "bajas-y-reembolsos.md", "seccion": "Pausar la membresía", "sede": null},
+  {"id": 5, "pregunta": "Soy de la sede de Madrid, ¿puedo traer a mi perro?", "documento": "normas-de-uso.md", "seccion": "Animales de compañía", "sede": "Madrid"},
+  {"id": 6, "pregunta": "Tengo el plan Flex, ¿puedo entrar un domingo?", "documento": "normas-de-uso.md", "seccion": "Horarios de acceso", "sede": null},
+  {"id": 7, "pregunta": "I'm a member in Lisbon, how much notice do I need to give to cancel?", "documento": "lisbon_house_rules.md", "seccion": "Membership cancellation", "sede": "Lisboa"},
+  {"id": 8, "pregunta": "¿Puedo dejar comida en la nevera en agosto?", "documento": "aviso-verano.md", "seccion": "Aviso de verano", "sede": null},
+  {"id": 9, "pregunta": "¿Tienen aparcamiento para bicicletas?", "documento": null, "seccion": null, "sede": null},
+  {"id": 10, "pregunta": "¿Cuál es la capital de Portugal?", "documento": null, "seccion": null, "sede": null},
+  {"id": 11, "pregunta": "Estoy en la sede de Lisboa, ¿puedo llevar a mi perro?", "documento": "lisbon_house_rules.md", "seccion": "Pets", "sede": "Lisboa"},
+  {"id": 12, "pregunta": "¿Cuánto me cuesta imprimir 20 páginas en color?", "documento": "internet-e-impresion.md", "seccion": "Impresión", "sede": null},
+  {"id": 13, "pregunta": "Ya he gastado las horas de sala de mi plan este mes, ¿cuánto pago por cada hora extra?", "documento": "reservas-salas.md", "seccion": "Cómo reservar", "sede": null}
 ]
